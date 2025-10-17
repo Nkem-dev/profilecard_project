@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <article data-testid="test-profile-card">
+        <figure>
+            <img data-testid="test-user-avatar" src="nkem.jpg" alt="User Avatar">
+            <figcaption>User Photo</figcaption>
+            <input type="file" id="avatar-upload" accept="image/*">
+            <button onclick="document.getElementById('avatar-upload').click();">Upload Avatar</button>
+        </figure>
+
+          <div class="content">
+        
+                <h2 data-testid="test-user-name" aria-label="User:Nkemjika Atuora">Nkemjika Atuora</h2>
+          
+            <p data-testid="test-user-bio">I’m a passionate software developer with a strong focus on building scalable, maintainable, and user-centric applications. I thrive in fast-paced environments, translating complex problems into clean, efficient code and thoughtful architecture.</p>
+            <time data-testid="test-user-time">Loading...</time>
+            <nav data-testid="test-user-social-links">
+                
+                    <a data-testid="test-user-social-twitter" href="https://x.com/Nkem_dev__?t=Yme2Db3z1sS3twEVhVjKHg&s=09" target="_blank" rel="noopener noreferrer">Twitter</a>
+                    <a data-testid="test-user-social-linkedin" href="https://www.linkedin.com/in/nkemjika-atuora-b93467363?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a data-testid="test-user-social-github" href="https://github.com/Nkem-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </ul>
+            </nav>
+            <section>
+
+                <div class="hobbies-container">
+                     <div class="hobbies">
+
+                     <h3>Hobbies</h3>
+                <ul data-testid="test-user-hobbies">
+                    <li>Coding</li>
+                    <li>Watching Movies</li>
+                    <li>Listening to Music</li>
+                </ul>
+
+                </div>
+
+                <div class="dislikes">
+                    <h3>Dislikes</h3>
+                <ul data-testid="test-user-dislikes">
+                    <li>Crowded places</li>
+                    <li>Beans</li>
+                    <li>Noise</li>
+                </ul>
+                </div>
+
+                </div>
+               
+               
+            </section>
+    
+        </div>
+
+
+
+    </article>
+    
+    <script src="index.js"></script>
+</body>
+</html>
