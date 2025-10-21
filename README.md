@@ -69,3 +69,53 @@ Time Format: Modify the toLocaleString options in the JavaScript to adjust the d
 Resize the browser window or use DevTools (F12 → Toggle Device Toolbar) to emulate tablet (e.g., iPad) and mobile (e.g., iPhone) views.
 
 Verify layout, font sizes, and spacing adjust correctly.
+
+
+
+ ## Contact Us Page
+ Custom JavaScript Form Validation (no browser defaults)
+
+Real-time input validation for:
+
+Full Name (required)
+
+Email (valid email format)
+
+Subject (required)
+
+Message (minimum 10 characters)
+
+Dynamic error messages and visual feedback
+
+Accessible ARIA attributes for screen readers
+
+Form submission simulation 
+
+Displays success message on valid submission
+
+Prevents accidental submission with the Enter key (except inside textareas)
+
+Submit button disabled until all inputs are valid
+
+## About Us Page
+It is structured into multiple sections:
+
+Bio
+
+Goals in the Program
+
+Areas of Low Confidence
+
+Note to Future Self
+
+Extra Thoughts
+
+Uses semantic HTML5 elements for clarity and accessibility
+
+Organized content with headers, lists, and blockquotes
+
+Clean and responsive design
+
+Encourages self-reflection and growth mindset presentation
+
+Design is responsive for both on tablet, desktop, and mobile view
